@@ -16,7 +16,7 @@ import sys
 
 EXCUSE = (
     "Sorry \u2014 my grinder hit snooze, my boiler's still in its dressing "
-    "gown, and the beans unionized at dawn. Your latte is in negotiations."
+    "gown, and the beans unionized at dawn. Your latte is stuck in mediation."
 )
 
 
